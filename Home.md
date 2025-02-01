@@ -7,7 +7,9 @@ Lab goal; summary of work performed; summary of outcome
 The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
-4 Resistors (any value), 1 10k Resistor, 4 Capacitors (any value, at least one electrolytic)
+- 4 Resistors (any value)
+- 1 10k Resistor
+-  4 Capacitors (any value, at least one electrolytic)
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
