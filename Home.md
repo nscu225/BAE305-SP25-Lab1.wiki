@@ -7,14 +7,13 @@ Lab goal; summary of work performed; summary of outcome
 The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
-4 Resistors, 4 Capacitors
+4 Resistors (any value), 1 10k Resistor, 4 Capacitors (any value, at least one electrolytic)
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
-1. What *YOU* did. How *YOU* did it.
+1. 
 2. We solder the resistors to a solder bread board.
 - We set the temperature of the soldering iron to 700 &deg;C.
 - We tinned the soldering iron.
@@ -23,10 +22,10 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 ADD PICTURE
 
 # Test Equipment
-1. Fluke 87 V DMM
-2. Oscilloscope Tektronix TS2012
+1. Digital Multimeter
+2. Oscilloscope
 3. Function Generator
-4. Power Supply
+4. DC Power Supply
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
@@ -37,10 +36,12 @@ This section deals with the method for obtaining your results. Make sure to be c
 The results obtained for step 1.1 of this lab are shown in the table below.
 
 **Resistor Values Table**
-|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
-|----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
+|Color Code|Expected Value (&Omega;)|Maximum Value (&Omega;)|Minimum Value (&Omega;)|Measured Value (&Omega;)|
+|----------|----------|----------|----------|----------|
+|Red-Red-Gold-Gold|2.2+/-5%|2.31|2.09|2.2|
+|Brown-Black-Brown-Gold|100+/-5%|105|95|99|
+|Red-Red-Orange-Gold|3.3k+/-5%|3.465k|3.135k|3.3k|
+|Red-Red-Green-Gold|2.2x10^6+/-5%|2.31x10^6|2.09x10^6|2.22x10^6|
    
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
