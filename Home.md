@@ -50,12 +50,32 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 **Capacitor Values Table**
 |Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
 |----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+|100|x|No|
+|0.001|0.0041|Yes|
+|2.2x10^-5|4.1x10^-4|No|
+|1|1.25|Yes|
+
+**Voltages Connected to Power Supply**
+|Expected Value (V)|Measured Value (V)|3.3/5V Output (V)|12V Output (V)|
+|----------|----------|----------|----------|
+|+1.5|1.503|5.18|11.99|
+|+7|7.0|5.18|11.99|
+|+12|12.0|5.18|11.99|
+
+**Voltages Connected to Power Supply**
+|Method of Measurement|Measured Amplitude (V)|Measured Frequency (kHz)|
+|----------|----------|----------|
+|Counting Squares|6.25|2.1|
+|Moveable Cursors|6.56|2.27|
+|Measurement Features|6.5|2.26|
+|Fluke DMM|4.38|2.26|
 
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
+Discussion Question 1 (DMM and Power Supply): Do the instruments agree with each other? Why?
+Discussion Question 2 (DMM and Oscilloscope): Do the instruments agree? Why?
+
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
 We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
