@@ -74,6 +74,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 
 # Discussion
 Discussion Question 1 (DMM and Power Supply): Do the instruments agree with each other? Why?
+
 Discussion Question 2 (DMM and Oscilloscope): Do the instruments agree? Why?
 
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
