@@ -27,8 +27,11 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - Set the front dial to read DC voltage
 - Measure each set of the voltages using the DMM (see image below)
  ![](https://media-hosting.imagekit.io//884af86395f546c8/IMG_5534.jpg?Expires=1833245721&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=XJbngwOE71kg3oJ34onGq5LDoxu~0J5GUpjcj0vnxj-vhe6XkyJx8nnBsrppF0MkJImGDdJEjQk8pjA53J-gvBqHY6yOvtJnb2HujUUoEDa-zuiAxJVdtoytB8SsRD1SRtgbwwMjOEpyY5yeWknYqtzBqeQZOXQZhPSKaOclOY5jtEU95f7ejhyhmkyYx6HeD4I6IqQQhshjTDNEE2K6WdGOHy-MzUKHp61sv-ymi5wzw8v09fTOxlxyxAVtDl0j-cO-4n4TfERdWk7RADIcp-P2qc2QM3iIIleSUlngMzYnczy4eMpTRIxdqbICMfq8sc7BVssHOe~4kqn4g4~4SA__)
-
-ADD PICTURE
+- Measure the value of the 3.3V/5.0V and 12V outputs and record
+4. Observe the signal on the oscilloscope
+- Connect a 10 k&Omega; resistor to the Function Generator
+- Set the Function Generator to produce a 2kHz sine wave with maximum amplitude
+- Measure the amplitude and frequency of the wave using 4 different methods: Counting squares on the O-Scope, Using the moveable cursors on the O-Scope, Using the measurement feature on the O-Scope, and using the Fluke DMM.
 
 # Test Equipment
 1. Digital Multimeter
