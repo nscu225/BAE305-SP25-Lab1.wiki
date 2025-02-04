@@ -7,9 +7,13 @@ Lab goal; summary of work performed; summary of outcome
 The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
-- 4 Resistors (any value)
-- 1 10k Resistor
--  4 Capacitors (any value, at least one electrolytic)
+*  4 Resistors of different values
+*  1 10k Resistor
+*   4 Capacitors (any value, at least one electrolytic)
+* A digital Multimeter
+* A Function Generator
+* An Oscilloscope
+* A DC Power Supply
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
@@ -30,14 +34,20 @@ ADD PICTURE
 4. DC Power Supply
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
+* Determine the color code, expected resistance and tolerance, and maximum and minimum values. In addition, measure the resistance of the resistor using the DMM. Summarize the results in a table. 
+* Measure the capacitance of each capacitor by first estimating the value and then measuring the actual value using the DMM.
+* Plug in the D.C. Power Supply and turn it on. Identify the settings, knobs, and display values. Set the main output current to 0.25 A and set the voltage to +1.5V, then +7V, and then +12V. Measure each voltage using the DMM. 
+* Repeat previous step in the 3.3/5V and 12V outputs.
+* Connect a 10k resistor to the output of the Function Generator to produce a 2kHz sine wave of maximum amplitude and observe the signal using the oscilloscope. Measure the amplitude and frequency of the wave the following ways:
+1. "Counting Squares" on the oscilloscope screen.
+2. Using the moveable cursors on the oscilloscope.
+3. Using the measurement features of the oscilloscope.
+4. Using the DMM.
 
 # Test Results
 The results obtained for step 1.1 of this lab are shown in the table below.
 
-**Resistor Values Table**
+**Table 1-Resistor Values Table**
 |Color Code|Expected Value (&Omega;)|Maximum Value (&Omega;)|Minimum Value (&Omega;)|Measured Value (&Omega;)|
 |----------|----------|----------|----------|----------|
 |Red-Red-Gold-Gold|2.2+/-5%|2.31|2.09|2.2|
@@ -47,7 +57,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
    
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
-**Capacitor Values Table**
+**Table 2-Capacitor Values Table**
 |Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
 |----------|----------|----------|
 |100|x|No|
@@ -55,14 +65,14 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |2.2x10^-5|4.1x10^-4|No|
 |1|1.25|Yes|
 
-**Voltages Connected to Power Supply**
+**Table 3-Voltages Connected to Power Supply**
 |Expected Value (V)|Measured Value (V)|3.3/5V Output (V)|12V Output (V)|
 |----------|----------|----------|----------|
 |+1.5|1.503|5.18|11.99|
 |+7|7.0|5.18|11.99|
 |+12|12.0|5.18|11.99|
 
-**Voltages Connected to Power Supply**
+**Table 4-Voltages Connected to Power Supply**
 |Method of Measurement|Measured Amplitude (V)|Measured Frequency (kHz)|
 |----------|----------|----------|
 |Counting Squares|6.25|2.1|
@@ -73,20 +83,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
-Discussion Question 1 (DMM and Power Supply): Do the instruments agree with each other? Why?
-
-Discussion Question 2 (DMM and Oscilloscope): Do the instruments agree? Why?
-
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
-
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+We were able to determine that all resistors fell within the tolerance as shown in Table 1. We initially found that Resistor 1 did not fall within the tolerance due to the resistance in the cables of the DMM. However, after finding the resistance in the cables by connecting the leads of the DMM, we found that Resistor 1 fell within the tolerance. We also found that the electrolytic capacitor was unable to be measured using the DMM. We estimated it to be 1*10^-4 F, however, the DMM displayed an "Out of Range" message. We were able to determine that the meter on the D.C. Power Supply was approximately the same value that was measured by the DMM as shown in Table 3. However, we attributed this almost negligible difference to resistances in the cables of the DMM. The function generator was set to produce a 2kHz sine wave and was observed via oscilloscope. The amplitude and frequency of the sine wave were measure 4 ways, as outlined in Test Procedures. We found that the frequency measurement was relatively consistent (approximately 2.2 kHz). Methods 1-3 of measuring the amplitude of the sine wave were similar, but method 4 resulted in a slightly different value. The DMM uses RMS or root mean square to calculate amplitude. This means that the measured amplitude was divided by the square root of two, which resulted in a slightly lower value of 4.38V.
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
-
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+In summary, all of the resistors fell in tolerance after taking into account the resistance in the cables of the DMM. Two of the four capacitors were measured to be what they were estimated to be. Capacitor 1 displayed an "out of range" message on the DMM when the measurement was taken. We discovered that the D.C. Power Supply supplies approximately the voltage and current that it is set to. We used four methods to determine the amplitude and frequency and found that the four methods produced similar measurements. Three of the four methods used to measure amplitude produced similar measurements with the other producing a smaller amplitude due to RMS. We found that using the measurement features on the oscilloscope was the most efficient way to measure amplitude and frequency.
