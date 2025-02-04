@@ -1,10 +1,9 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Well-Equipped
-* By: Kynady Thomas and Natalie Cupples
+By: Kynady Thomas and Natalie Cupples
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to learn how to use different pieces of electronic testing equipment for future labs. To do this, we practiced generating and measuring resistance, voltage and capacitance using a Digital Multimeter, an oscilloscope, a Function Generator, and a Direct Current Power Supply. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
 *  4 Resistors of different values
@@ -16,11 +15,18 @@ The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., 
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
-1. 
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
+1. We verified the resistance of the four given resistors
+- Turn on the Fluke DMM
+- Connect the positive and common leads to each side of the resistor
+- Read and record the value displayed in Ohms
+2. We set the Fluke DMM to read capacitance (F) and repeated step 1
+3. We compared the voltage on the DMM to the voltage on the Power Supply
+- Plug in and turn on the DC Power Supply
+- Set the main output current to the minimum
+- Set the voltage to +1.5V, then +7.0V, and then +12.0V
+- Set the front dial to read DC voltage
+- Measure each set of the voltages using the DMM (see image below)
+ ![](https://media-hosting.imagekit.io//884af86395f546c8/IMG_5534.jpg?Expires=1833245721&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=XJbngwOE71kg3oJ34onGq5LDoxu~0J5GUpjcj0vnxj-vhe6XkyJx8nnBsrppF0MkJImGDdJEjQk8pjA53J-gvBqHY6yOvtJnb2HujUUoEDa-zuiAxJVdtoytB8SsRD1SRtgbwwMjOEpyY5yeWknYqtzBqeQZOXQZhPSKaOclOY5jtEU95f7ejhyhmkyYx6HeD4I6IqQQhshjTDNEE2K6WdGOHy-MzUKHp61sv-ymi5wzw8v09fTOxlxyxAVtDl0j-cO-4n4TfERdWk7RADIcp-P2qc2QM3iIIleSUlngMzYnczy4eMpTRIxdqbICMfq8sc7BVssHOe~4kqn4g4~4SA__)
 
 ADD PICTURE
 
