@@ -1,9 +1,10 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Well-Equipped
 By: Kynady Thomas and Natalie Cupples
+February 3, 2025
 
 # Summary
-The goal of this lab is to learn how to use different pieces of electronic testing equipment for future labs. To do this, we practiced generating and measuring resistance, voltage and capacitance using a Digital Multimeter, an oscilloscope, a Function Generator, and a Direct Current Power Supply. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to learn how to use different pieces of electronic testing equipment for future labs. To do this, we practiced generating and measuring resistance, voltage and capacitance using a Digital Multimeter, an oscilloscope, a Function Generator, and a Direct Current Power Supply. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki. At the end of this lab, we successfully operated different electronics and recorded data for various components.
 
 # Materials
 *  4 Resistors of different values
