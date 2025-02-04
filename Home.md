@@ -12,8 +12,6 @@ The goal of this lab is to learn how to use different pieces of electronic testi
 
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
 1. We verified the resistance of the four given resistors
 - Turn on the Fluke DMM
@@ -33,7 +31,8 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 
 4. Observe the signal on the oscilloscope
 - Connect a 10 k&Omega; resistor to the Function Generator
-- Set the Function Generator to produce a 2kHz sine wave with maximum amplitude
+- Set the Function Generator to produce a 2kHz sine wave with maximum amplitude (see image below)
+![](https://media-hosting.imagekit.io//026a0ffcc01a4a6f/IMG_5538.jpg?Expires=1833248909&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=2m3s4oFSyXWc~-FbbUQGCLlg34SO-JQtlqwot4o2t2F--E-4YgsxdjDxqeOuKsls4DdYfdtR8tMg4VPkqaKTPUAP3yFahxkSuI2SYyR0CiNjyl~Lk8TZvh57~103IST1gsw3BLuNCrrUxrP2kQl~1nfEoQ0iAloua5dOuOxE4NuujxdNVvR0o8YUihpexqzDXCPayVSNwv~icdGYEvvYgUpgGVmVyqCF8YYQOlKNDZS3-uU0rljB9vWhndcG4sAwbJ8v2f0OLsv6pVYi45n12nS-3KygbXEH6LGOQNusp87OOz1-gyOIctuYstVSGtDjX1F9XUMfCXJCAQGVmuaMXg__)
 - Measure the amplitude and frequency of the wave using 4 different methods: Counting squares on the O-Scope, Using the moveable cursors on the O-Scope, Using the measurement feature on the O-Scope, and using the Fluke DMM.
 
 # Test Equipment
@@ -54,7 +53,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 4. Using the DMM.
 
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+The results obtained for step 1 of this lab are shown in the table below.
 
 **Table 1-Resistor Values Table**
 |Color Code|Expected Value (&Omega;)|Maximum Value (&Omega;)|Minimum Value (&Omega;)|Measured Value (&Omega;)|
@@ -64,7 +63,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |Red-Red-Orange-Gold|3.3k+/-5%|3.465k|3.135k|3.3k|
 |Red-Red-Green-Gold|2.2x10^6+/-5%|2.31x10^6|2.09x10^6|2.22x10^6|
    
-2. The results obtained for step 1.2 of this lab are shown in the table below.
+2. The results obtained for step 2 of this lab are shown in the table below.
 
 **Table 2-Capacitor Values Table**
 |Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
@@ -74,12 +73,16 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |2.2x10^-5|4.1x10^-4|No|
 |1|1.25|Yes|
 
+3. The results obtained for step 3 of this lab are shown in the table below.
+
 **Table 3-Voltages Connected to Power Supply**
 |Expected Value (V)|Measured Value (V)|3.3/5V Output (V)|12V Output (V)|
 |----------|----------|----------|----------|
 |+1.5|1.503|5.18|11.99|
 |+7|7.0|5.18|11.99|
 |+12|12.0|5.18|11.99|
+
+4. The results obtained for step 4 of this lab are shown in the table below.
 
 **Table 4-Voltages Connected to Power Supply**
 |Method of Measurement|Measured Amplitude (V)|Measured Frequency (kHz)|
@@ -88,8 +91,6 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |Moveable Cursors|6.56|2.27|
 |Measurement Features|6.5|2.26|
 |Fluke DMM|4.38|2.26|
-
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
 We were able to determine that all resistors fell within the tolerance as shown in Table 1. We initially found that Resistor 1 did not fall within the tolerance due to the resistance in the cables of the DMM. However, after finding the resistance in the cables by connecting the leads of the DMM, we found that Resistor 1 fell within the tolerance. We also found that the electrolytic capacitor was unable to be measured using the DMM. We estimated it to be 1*10^-4 F, however, the DMM displayed an "Out of Range" message. We were able to determine that the meter on the D.C. Power Supply was approximately the same value that was measured by the DMM as shown in Table 3. However, we attributed this almost negligible difference to resistances in the cables of the DMM. The function generator was set to produce a 2kHz sine wave and was observed via oscilloscope. The amplitude and frequency of the sine wave were measure 4 ways, as outlined in Test Procedures. We found that the frequency measurement was relatively consistent (approximately 2.2 kHz). Methods 1-3 of measuring the amplitude of the sine wave were similar, but method 4 resulted in a slightly different value. The DMM uses RMS or root mean square to calculate amplitude. This means that the measured amplitude was divided by the square root of two, which resulted in a slightly lower value of 4.38V.
