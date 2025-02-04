@@ -1,6 +1,7 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Well-Equipped
 By: Kynady Thomas and Natalie Cupples
+
 February 3, 2025
 
 # Summary
